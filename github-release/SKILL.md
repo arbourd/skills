@@ -1,6 +1,7 @@
 ---
 name: github-release
 description: Plan a repository release, prepare its notes, and create a draft GitHub release.
+argument-hint: "[major|minor|patch]"
 disable-model-invocation: true
 ---
 
